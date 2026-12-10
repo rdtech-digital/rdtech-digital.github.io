@@ -280,3 +280,4 @@ $('navlinks').addEventListener('click', e => {
 });
 
 $('year').textContent = new Date().getFullYear();
+// RD TECH - Atualização Cloudflare Pages
